@@ -1,0 +1,8 @@
+POST  http://localhost:8080/album
+Content-Type: application/json
+
+{
+    "Song":"Big things",
+    "Artiste":"Salvation Singers",
+    "Year": "2019"
+}

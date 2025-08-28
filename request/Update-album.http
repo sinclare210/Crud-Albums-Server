@@ -1,0 +1,8 @@
+PUT http://localhost:8080/album/1
+Content-Type: application/json
+
+{
+    "Song":"Big things changed",
+    "Artiste":"Salvation ",
+    "Year": "2019"
+}
